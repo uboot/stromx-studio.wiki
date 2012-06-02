@@ -1,3 +1,4 @@
+* zoom function for stream editor and data visualizer
 * error view which displays stromx errors
 * allow **OperatorModel::Data()** and **OperatorModel::setData()** to time out
 * allow **DataManager::updateLayerData()** to time out
