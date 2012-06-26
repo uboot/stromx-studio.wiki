@@ -1,5 +1,5 @@
 * zoom function for stream editor and data visualizer
-* column widths should be adjustable
+* **DONE** [column widths should be adjustable]
 * **DONE** [error view which displays stromx errors]
 * **DONE** [allow **OperatorModel::Data()** and **OperatorModel::setData()** to time out]
 * **DONE** [allow **DataManager::updateLayerData()** to time out]
