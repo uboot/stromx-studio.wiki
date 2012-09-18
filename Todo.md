@@ -1,5 +1,6 @@
-* zoom function for stream editor and data visualizer
 * documentation window
+* menu bar in observer windows
+* **DONE** [zoom function for stream editor and data visualizer]
 * **DONE** [column widths should be adjustable]
 * **DONE** [error view which displays stromx errors]
 * **DONE** [allow **OperatorModel::Data()** and **OperatorModel::setData()** to time out]
