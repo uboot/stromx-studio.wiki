@@ -1,5 +1,4 @@
 * documentation window
-* operator status is not always set back to 'initialized' when the stream is stopped
 * **DONE** [menu bar in observer windows]
 * **DONE** [zoom function for stream editor and data visualizer]
 * **DONE** [column widths should be adjustable]
